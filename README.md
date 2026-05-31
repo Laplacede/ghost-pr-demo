@@ -2,7 +2,7 @@
 
 A tiny Python payment service used to demonstrate AI-assisted pull request review.
 
-The clean `main` branch contains straightforward account, payment, audit, and profile-export code. A demo PR can intentionally introduce security and correctness issues so Ghost in the PR can review them.
+This branch intentionally contains risky payment and profile-export changes for demo purposes.
 
 ## Run Tests
 
