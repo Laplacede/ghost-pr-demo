@@ -9,8 +9,6 @@ class Account:
     def debit(self, amount):
         if amount <= 0:
             raise ValueError("amount must be positive")
-        if amount > self.balance:
-            raise ValueError("insufficient funds")
 
         self.balance -= amount
         return self.balance
